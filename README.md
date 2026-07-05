@@ -1,1 +1,1 @@
-# holistic-evaluation-of-cultural-risk-and-misinterpretation-in-solo-travel
+# 	7. Holistic Evaluation of Cultural Risk and Misinterpretation in Solo Travel 
